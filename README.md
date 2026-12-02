@@ -152,5 +152,50 @@ view1_labeled = X_labeled[:, :2]
 #### View 2: Petal Measurements
 view2_labeled = X_labeled[:, 2:]
 
+## Explainable AI (XAI) – SHAP Analysis
+
+## Overview
+This project demonstrates Explainable Artificial Intelligence (XAI) using SHAP (SHapley Additive exPlanations). It explains how individual input features influence machine learning model predictions.
+
+## Project Contents
+- `shap_loan_xai.py` – Python implementation of SHAP-based loan prediction explanation.
+- `Shap_value_impact.png` – Visualization showing the impact of different features on model predictions.
+- `shap_waterfall.png` – SHAP waterfall plot illustrating how individual features contribute to a particular prediction.
+
+## Technologies Used
+- Python
+- Machine Learning
+- SHAP
+- Pandas
+- NumPy
+- Matplotlib
+- Scikit-learn
+
+## Key Features
+1. Builds a machine learning model for loan prediction.
+2. Uses SHAP values to explain model predictions.
+3. Identifies important features influencing loan approval or rejection.
+4. Generates visual explanations using SHAP plots.
+5. Improves model transparency and interpretability.
+
+## How to Run
+
+Install the required libraries:
+
+```bash
+pip install shap pandas numpy matplotlib scikit-learn
+```
+
+Execute the program:
+
+```bash
+python shap_loan_xai.py
+```
+
+## Output
+The project generates SHAP visualizations that help understand feature contributions and explain individual model predictions.
+
+## Objective
+To demonstrate how Explainable AI can make machine learning predictions more transparent, understandable, and interpretable.
 
 
